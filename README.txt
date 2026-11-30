@@ -1,6 +1,6 @@
+Personal website of Esther Rolf: https://www.estherrolf.com
 
-This is my personal website!
+A single self-contained page (index.html). The GEM Lab website lives in a separate repo
+(estherrolf/gemlab) and is served at https://www.estherrolf.com/gemlab/.
 
-This website is a modified version of Editorial by HTML5 UP (see https://html5up.net/editorial)
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+full_bio.html and getting_involved.html are redirects kept so old links keep working.
